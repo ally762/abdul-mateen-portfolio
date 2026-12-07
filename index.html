@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdul Mateen — Web Developer · 3D Websites · AI Chatbots</title>
+  <meta name="description" content="Abdul Mateen builds premium websites, immersive 3D web experiences, AI chatbots, admin dashboards and custom CRMs for businesses that want to stand out.">
+  <meta name="author" content="Abdul Mateen">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abdul Mateen — Web Developer · 3D Websites · AI Chatbots">
+  <meta property="og:description" content="Premium websites, 3D web experiences, AI chatbots and self-editable dashboards.">
+  <meta property="og:image" content="https://ally762.github.io/abdul-mateen-portfolio/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&f[]=satoshi@400,500,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body class="loading">
+
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__top">
+      <span>Abdul Mateen</span>
+      <span>Portfolio — 2026</span>
+    </div>
+    <div class="loader__inner">
+      <span class="loader__word">Websites<br>that <em>feel</em> alive.</span>
+      <span class="loader__count"><span id="loaderCount">0</span>%</span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__ring"><span class="cursor__label"></span></span><span class="cursor__dot"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Abdul Mateen, back to top">
+      <span class="logo-mark">AM</span>
+      <span class="nav__logo-text">Abdul Mateen</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#private">Private work</a>
+      <a href="#process">Process</a>
+    </nav>
+    <a href="#contact" class="btn btn--small magnetic nav__cta"><span>Let's talk</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#work"><span>01</span>Work</a>
+      <a href="#services"><span>02</span>Services</a>
+      <a href="#private"><span>03</span>Private work</a>
+      <a href="#process"><span>04</span>Process</a>
+      <a href="#contact"><span>05</span>Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <p class="eyebrow hero__fade"><span class="pulse"></span>Available for new projects</p>
+
+        <h1 class="hero__title" aria-label="Abdul Mateen">
+          <span class="line" aria-hidden="true"><span>Abdul</span></span>
+          <span class="line" aria-hidden="true"><span><i class="serif">Mateen</i><b class="dot"></b></span></span>
+        </h1>
+
+        <div class="hero__bottom">
+          <p class="hero__lead hero__fade">
+            Web developer building
+            <span class="sr-only">premium websites, 3D web experiences, AI chatbots, admin dashboards and custom CRMs</span>
+            <span class="rotator" aria-hidden="true">
+              <span class="rotator__word is-active">premium websites</span>
+              <span class="rotator__word">3D web experiences</span>
+              <span class="rotator__word">AI chatbots</span>
+              <span class="rotator__word">admin dashboards</span>
+              <span class="rotator__word">custom CRMs</span>
+            </span>
+            for businesses that want to stand out — and win more clients.
+          </p>
+          <div class="hero__ctas hero__fade">
+            <a href="#work" class="btn btn--primary magnetic"><span>See my work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic"><span>Start a project</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero__meta hero__fade">
+          <div><strong><span data-count="12">0</span>+</strong><span>Live client websites</span></div>
+          <div><strong><span data-count="9">0</span></strong><span>Websites with my AI chatbots</span></div>
+          <div><strong>US&nbsp;·&nbsp;CA</strong><span>Clients across North America</span></div>
+          <a href="#work" class="hero__scroll"><span>Scroll</span><i></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Website Development</span><span class="star">✦</span>
+        <span class="outline">3D Websites</span><span class="star">✦</span>
+        <span>AI Chatbots</span><span class="star">✦</span>
+        <span class="outline">Admin Dashboards</span><span class="star">✦</span>
+        <span>Custom CRM</span><span class="star">✦</span>
+        <span class="outline">Shopify Themes</span><span class="star">✦</span>
+        <span>Website Development</span><span class="star">✦</span>
+        <span class="outline">3D Websites</span><span class="star">✦</span>
+        <span>AI Chatbots</span><span class="star">✦</span>
+        <span class="outline">Admin Dashboards</span><span class="star">✦</span>
+        <span>Custom CRM</span><span class="star">✦</span>
+        <span class="outline">Shopify Themes</span><span class="star">✦</span>
+      </div>
+    </div>
+
+    <!-- Statement -->
+    <section class="statement">
+      <div class="container statement__grid">
+        <p class="sec-label">About</p>
+        <div>
+          <p class="statement__text" id="statement">I'm Abdul Mateen — a developer who blends <em>clean code,</em> <em>3D motion</em> and <em>AI</em> to build websites that don't just look premium. They load fast, tell your story, answer your customers around the clock and <em>turn visitors into leads.</em></p>
+          <div class="statement__foot" data-reveal>
+            <a href="#contact" class="link-line">Let's work together</a>
+            <span class="statement__note">HTML · CSS · JavaScript · Three.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="sec-label" data-reveal>Selected work</p>
+            <h2 class="sec-title" data-reveal>Live projects,<br><em>real clients.</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects" data-reveal>
+            <button class="filter active" data-filter="all">All <sup>7</sup></button>
+            <button class="filter" data-filter="web">Websites <sup>4</sup></button>
+            <button class="filter" data-filter="3d">3D <sup>1</sup></button>
+            <button class="filter" data-filter="ai">AI Chatbots <sup>4</sup></button>
+            <button class="filter" data-filter="shopify">Shopify <sup>1</sup></button>
+          </div>
+        </div>
+
+        <div class="projects" id="projects">
+
+          <!-- 01 AirPro -->
+          <article class="project project--wide" data-cat="3d web ai" data-reveal style="--tint: 255,122,47">
+            <a class="project__media" href="https://airpro-mobile.com/" target="_blank" rel="noopener" data-cursor="Visit">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>airpro-mobile.com</span></div>
+                <img src="assets/projects/airpro.webp" alt="AirPro Mobile homepage — aircraft mechanic services with a 3D hero" width="1280" height="800" loading="lazy">
+              </div>
+            </a>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">01</span>
+                <div class="tags"><span class="tag tag--hot">3D Website</span><span class="tag tag--ai">AI Chatbot</span></div>
+              </div>
+              <h3>AirPro Mobile</h3>
+              <p class="project__meta">Aviation · Stuart, Florida</p>
+              <p class="project__desc">A cinematic, 3D-driven website for a mobile aircraft maintenance company. A WebGL hero, scroll-driven storytelling and a built-in quote form make the brand feel as premium as the jets it services — backed by an AI chatbot for instant answers.</p>
+              <ul class="stack"><li>Three.js</li><li>WebGL</li><li>GSAP</li><li>JavaScript</li></ul>
+              <a class="link-arrow" href="https://airpro-mobile.com/" target="_blank" rel="noopener">Visit live site
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02 Automate Pilot -->
+          <article class="project project--wide project--flip" data-cat="web ai" data-reveal style="--tint: 56,140,255">
+            <a class="project__media" href="https://theautomatepilot.com/" target="_blank" rel="noopener" data-cursor="Visit">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>theautomatepilot.com</span></div>
+                <img src="assets/projects/automate.webp" alt="The Automate Pilot homepage — AI automation agency" width="1280" height="800" loading="lazy">
+              </div>
+              <img class="chat-float" src="assets/projects/automate-chat.webp" alt="Pilot, the AI chatbot, open on the website" width="662" height="611" loading="lazy">
+            </a>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">02</span>
+                <div class="tags"><span class="tag">Website</span><span class="tag tag--ai">AI Chatbot</span></div>
+              </div>
+              <h3>The Automate Pilot</h3>
+              <p class="project__meta">AI automation agency</p>
+              <p class="project__desc">A high-tech website for an AI automation agency, paired with “Pilot” — a custom AI assistant that greets visitors, answers questions about automation and helps them book a free call with the team.</p>
+              <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>AI Assistant</li></ul>
+              <a class="link-arrow" href="https://theautomatepilot.com/" target="_blank" rel="noopener">Visit live site
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 03 NYA -->
+          <article class="project" data-cat="web" data-reveal style="--tint: 201,164,92">
+            <a class="project__media" href="https://ally762.github.io/nya-legal-immigration/" target="_blank" rel="noopener" data-cursor="Visit">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>nya-legal-immigration</span></div>
+                <img src="assets/projects/nya.webp" alt="NYA Legal, Immigration and Notary website with Toronto skyline hero" width="1280" height="800" loading="lazy">
+              </div>
+            </a>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">03</span>
+                <div class="tags"><span class="tag">Website Development</span></div>
+              </div>
+              <h3>NYA Legal &amp; Immigration</h3>
+              <p class="project__meta">Legal services · Toronto, Canada</p>
+              <p class="project__desc">A premium, unified website for an immigration, paralegal and notary practice — elegant typography, a cinematic skyline hero and clear paths to every service.</p>
+              <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Three.js</li></ul>
+              <a class="link-arrow" href="https://ally762.github.io/nya-legal-immigration/" target="_blank" rel="noopener">Visit live site
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04 Tristate -->
+          <article class="project" data-cat="web" data-reveal style="--tint: 220,50,50">
+            <a class="project__media" href="https://ally762.github.io/tristate-premium/" target="_blank" rel="noopener" data-cursor="Visit">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>tristate-premium</span></div>
+                <img src="assets/projects/tristate.webp" alt="Tristate classic muscle car restoration website" width="1280" height="800" loading="lazy">
+              </div>
+            </a>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">04</span>
+                <div class="tags"><span class="tag">Website Development</span></div>
+              </div>
+              <h3>Tristate Classic Car Restoration</h3>
+              <p class="project__meta">Automotive · South Florida</p>
+              <p class="project__desc">A bold, dark-themed website for a classic muscle-car restoration shop — showcasing builds and services, with a free-consultation form front and centre.</p>
+              <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <a class="link-arrow" href="https://ally762.github.io/tristate-premium/" target="_blank" rel="noopener">Visit live site
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05 Empire network -->
+          <article class="project project--wide project--network" data-cat="ai" data-reveal style="--tint: 60,80,200">
+            <div class="project__media clinics">
+              <a class="clinic" href="https://empirefootandankle.com/" target="_blank" rel="noopener" data-cursor="Visit">
+                <span class="clinic__img"><img src="assets/projects/empire.webp" alt="Empire Foot and Ankle Center website" width="1280" height="800" loading="lazy"></span>
+                <span class="clinic__name">Empire Foot &amp; Ankle</span>
+              </a>
+              <a class="clinic" href="https://www.chinopodiatry.com/" target="_blank" rel="noopener" data-cursor="Visit">
+                <span class="clinic__img"><img src="assets/projects/chino.webp" alt="Chino Podiatry website" width="1280" height="800" loading="lazy"></span>
+                <span class="clinic__name">Chino Podiatry</span>
+              </a>
+              <a class="clinic" href="https://tarzanafootcenter.com/" target="_blank" rel="noopener" data-cursor="Visit">
+                <span class="clinic__img"><img src="assets/projects/tarzana.webp" alt="Tarzana Foot Center website" width="1280" height="800" loading="lazy"></span>
+                <span class="clinic__name">Tarzana Foot Center</span>
+              </a>
+              <a class="clinic" href="https://www.riversidepodiatryclinic.com/" target="_blank" rel="noopener" data-cursor="Visit">
+                <span class="clinic__img"><img src="assets/projects/riverside.webp" alt="Riverside Podiatry Clinic website" width="1280" height="800" loading="lazy"></span>
+                <span class="clinic__name">Riverside Podiatry</span>
+              </a>
+              <a class="clinic" href="https://hollywoodfootcenter.com/" target="_blank" rel="noopener" data-cursor="Visit">
+                <span class="clinic__img"><img src="assets/projects/hollywood.webp" alt="Hollywood Foot Center website" width="1280" height="800" loading="lazy"></span>
+                <span class="clinic__name">Hollywood Foot Center</span>
+              </a>
+              <a class="clinic" href="https://ranchopodiatry.com/" target="_blank" rel="noopener" data-cursor="Visit">
+                <span class="clinic__img"><img src="assets/projects/rancho.webp" alt="Rancho Podiatry website" width="1280" height="800" loading="lazy"></span>
+                <span class="clinic__name">Rancho Podiatry</span>
+              </a>
+            </div>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">05</span>
+                <div class="tags"><span class="tag tag--ai">AI Chatbot × 6</span></div>
+              </div>
+              <h3>Empire Foot &amp; Ankle Network</h3>
+              <p class="project__meta">Healthcare · Southern California</p>
+              <p class="project__desc">One AI assistant, six clinic websites. I built and rolled out an AI chatbot across the Empire Foot &amp; Ankle Center network — answering patient questions around the clock and pointing them to the right clinic.</p>
+              <ul class="stack"><li>AI Chatbot</li><li>JavaScript</li><li>WordPress integration</li></ul>
+              <p class="project__hint">Tap any clinic to visit its live site.</p>
+            </div>
+          </article>
+
+          <!-- 06 Clarogena -->
+          <article class="project" data-cat="shopify" data-reveal style="--tint: 170,30,50">
+            <a class="project__media" href="https://clarogena.net/" target="_blank" rel="noopener" data-cursor="Visit">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>clarogena.net</span></div>
+                <img src="assets/projects/clarogena.webp" alt="Clarogena skincare Shopify store" width="1280" height="800" loading="lazy">
+              </div>
+            </a>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">06</span>
+                <div class="tags"><span class="tag tag--shop">Shopify Theme</span></div>
+              </div>
+              <h3>Clarogena</h3>
+              <p class="project__meta">Skincare · E-commerce</p>
+              <p class="project__desc">A custom Shopify store theme for a luxury skincare brand — editorial layouts, rich product storytelling and a polished shopping experience that feels as premium as the products.</p>
+              <ul class="stack"><li>Shopify</li><li>Liquid</li><li>CSS</li><li>JavaScript</li></ul>
+              <a class="link-arrow" href="https://clarogena.net/" target="_blank" rel="noopener">Visit live store
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 07 Workplace Coach -->
+          <article class="project" data-cat="ai" data-reveal style="--tint: 120,80,220">
+            <a class="project__media" href="https://www.theworkplacecoach.com/" target="_blank" rel="noopener" data-cursor="Visit">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>theworkplacecoach.com</span></div>
+                <img src="assets/projects/workplace.webp" alt="The Workplace Coach website with the AI leadership advisor chatbot open" width="1280" height="800" loading="lazy">
+              </div>
+            </a>
+            <div class="project__info">
+              <div class="project__top">
+                <span class="project__num">07</span>
+                <div class="tags"><span class="tag tag--ai">AI Chatbot</span></div>
+              </div>
+              <h3>The Workplace Coach</h3>
+              <p class="project__meta">Leadership coaching</p>
+              <p class="project__desc">An AI leadership advisor for an executive-coaching firm. It welcomes visitors, collects their details and answers questions about coaching programs instantly — turning website traffic into real conversations.</p>
+              <ul class="stack"><li>AI Chatbot</li><li>Lead capture</li><li>JavaScript</li></ul>
+              <a class="link-arrow" href="https://www.theworkplacecoach.com/" target="_blank" rel="noopener">Visit live site
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="sec-label" data-reveal>Services</p>
+            <h2 class="sec-title" data-reveal>What I can<br><em>build for you.</em></h2>
+          </div>
+          <p class="sec-intro" data-reveal>From a fast, beautiful website to the tools that run your business behind it — everything is custom-built around your goals.</p>
+        </div>
+
+        <div class="svc-list">
+          <div class="svc" data-reveal>
+            <span class="svc__num">01</span>
+            <h3>Website Development</h3>
+            <div class="svc__body">
+              <p>Custom websites that load fast, look sharp on every screen and are structured for SEO from day one — including Shopify store themes.</p>
+              <ul class="svc__tags"><li>Responsive</li><li>Speed-optimised</li><li>SEO-ready</li><li>Shopify</li></ul>
+            </div>
+            <span class="svc__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+          <div class="svc" data-reveal>
+            <span class="svc__num">02</span>
+            <h3>3D Website Development</h3>
+            <div class="svc__body">
+              <p>Immersive, interactive experiences built with Three.js and WebGL that make your brand impossible to forget — without sacrificing speed.</p>
+              <ul class="svc__tags"><li>Three.js</li><li>WebGL</li><li>Scroll animation</li><li>Interactive 3D</li></ul>
+            </div>
+            <span class="svc__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+          <div class="svc" data-reveal>
+            <span class="svc__num">03</span>
+            <h3>AI Chatbots</h3>
+            <div class="svc__body">
+              <p>Smart assistants trained on your business that answer visitors 24/7, capture their details and guide them to the next step — so you never miss an enquiry.</p>
+              <ul class="svc__tags"><li>Trained on your content</li><li>Lead capture</li><li>24/7 answers</li><li>Any website</li></ul>
+            </div>
+            <span class="svc__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+          <div class="svc" data-reveal>
+            <span class="svc__num">04</span>
+            <h3>Website Admin Dashboards</h3>
+            <div class="svc__body">
+              <p>Don't want to hire a developer for every small change? I build simple dashboards so you can edit your own text, images and content — no coding needed.</p>
+              <ul class="svc__tags"><li>Edit text &amp; images</li><li>Non-technical friendly</li><li>Secure login</li></ul>
+            </div>
+            <span class="svc__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+          <div class="svc" data-reveal>
+            <span class="svc__num">05</span>
+            <h3>Custom CRM Systems</h3>
+            <div class="svc__body">
+              <p>Tailor-made CRMs to manage leads, clients and follow-ups in one place — built around how your team actually works, not the other way round.</p>
+              <ul class="svc__tags"><li>Lead pipelines</li><li>Client records</li><li>Team access</li></ul>
+            </div>
+            <span class="svc__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private work -->
+    <section class="private" id="private">
+      <div class="container">
+        <div class="private__grid">
+          <div class="private__copy">
+            <p class="sec-label" data-reveal>Behind the login</p>
+            <h2 class="sec-title" data-reveal>Private work,<br><em>built to run.</em></h2>
+            <p class="private__lead" data-reveal>Some of my best work lives behind client logins. These systems are private to the businesses that use them every day — so they can't be shown publicly. But I've built them:</p>
+
+            <div class="pcards">
+              <div class="pcard" data-reveal>
+                <span class="pcard__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3 3-4.6 5.5-4.6s4.7 1.6 5.5 4.6"/><path d="M16 5.5a3 3 0 0 1 0 5.6M18 14.6c1.4.6 2.3 2 2.6 4.4"/></svg></span>
+                <h3>Custom CRMs</h3>
+                <p>Leads, clients and follow-ups in one place — shaped around each team's workflow.</p>
+              </div>
+              <div class="pcard" data-reveal>
+                <span class="pcard__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 9v11"/><path d="M11.5 13h6M11.5 16.5h4"/></svg></span>
+                <h3>Admin Dashboards</h3>
+                <p>Non-technical owners update their own website content — no developer required.</p>
+              </div>
+            </div>
+
+            <p class="private__note" data-reveal>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              Confidential client projects — details are never shared publicly.
+            </p>
+          </div>
+
+          <!-- Abstract dashboard illustration (no real client data) -->
+          <div class="mock" data-reveal aria-hidden="true">
+            <div class="mock__win">
+              <div class="mock__side">
+                <span class="mock__logo"></span>
+                <span class="sk w70 on"></span><span class="sk w55"></span><span class="sk w80"></span><span class="sk w60"></span><span class="sk w45"></span>
+              </div>
+              <div class="mock__main">
+                <div class="mock__top"><span class="sk w30 h12"></span><span class="mock__avatar"></span></div>
+                <div class="mock__kpis">
+                  <div class="kpi"><span class="sk w40"></span><span class="sk w60 h18"></span></div>
+                  <div class="kpi"><span class="sk w50"></span><span class="sk w45 h18"></span></div>
+                  <div class="kpi"><span class="sk w35"></span><span class="sk w55 h18"></span></div>
+                </div>
+                <div class="mock__chart">
+                  <svg viewBox="0 0 300 110" preserveAspectRatio="none">
+                    <defs><linearGradient id="mg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d4ff3f" stop-opacity=".35"/><stop offset="1" stop-color="#d4ff3f" stop-opacity="0"/></linearGradient></defs>
+                    <path class="mock__area" d="M0 90 C 30 80, 45 84, 70 70 S 115 40, 140 52 S 185 30, 210 34 S 255 12, 300 16 L300 110 L0 110Z" fill="url(#mg)"/>
+                    <path class="mock__line" d="M0 90 C 30 80, 45 84, 70 70 S 115 40, 140 52 S 185 30, 210 34 S 255 12, 300 16" fill="none" stroke="#d4ff3f" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="mock__rows">
+                  <div class="row"><span class="dot"></span><span class="sk w40"></span><span class="sk w20"></span><span class="pill"></span></div>
+                  <div class="row"><span class="dot"></span><span class="sk w55"></span><span class="sk w15"></span><span class="pill pill--b"></span></div>
+                  <div class="row"><span class="dot"></span><span class="sk w35"></span><span class="sk w25"></span><span class="pill"></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="mock__lock">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <span>Client data hidden</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab" data-reveal>
+          <div class="lab__left">
+            <span class="lab__badge"><span class="pulse"></span>In testing</span>
+            <h3>SEO Plugin</h3>
+          </div>
+          <p>My own plugin to make on-page SEO simpler for website owners — currently in testing and launching soon.</p>
+          <span class="lab__soon">Coming soon</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="sec-label" data-reveal>Process</p>
+            <h2 class="sec-title" data-reveal>Simple, clear,<br><em>no surprises.</em></h2>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num">01</span>
+            <h3>Discover</h3>
+            <p>We talk about your business, your customers and what a win looks like for you.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">02</span>
+            <h3>Design</h3>
+            <p>Layout, look and feel crafted around your brand — you review before any code is written.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">03</span>
+            <h3>Develop</h3>
+            <p>Clean, fast code — with 3D, AI or a dashboard wherever they genuinely add value.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">04</span>
+            <h3>Launch &amp; support</h3>
+            <p>Testing on every device, a smooth go-live, and help when you need changes later.</p>
+          </li>
+        </ol>
+
+        <div class="toolkit" data-reveal>
+          <span class="toolkit__label">Toolkit</span>
+          <ul>
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Three.js</li><li>WebGL</li><li>GSAP</li><li>Shopify</li><li>AI Integrations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="sec-label" data-reveal>Contact</p>
+        <h2 class="contact__title" data-reveal>Have a project<br>in <em>mind?</em></h2>
+        <div class="contact__row">
+          <p class="contact__lead" data-reveal>A new website, a 3D experience, an AI chatbot or a dashboard you can manage yourself — tell me what you need and let's make it happen.</p>
+          <!-- Contact buttons: add email / WhatsApp here when ready.
+          <div class="contact__actions" data-reveal>
+            <a class="btn btn--primary btn--lg magnetic" href="mailto:YOUR_EMAIL"><span>YOUR_EMAIL</span></a>
+            <a class="btn btn--ghost btn--lg magnetic" href="https://wa.me/YOUR_NUMBER" target="_blank" rel="noopener"><span>WhatsApp me</span></a>
+          </div>
+          -->
+          <div class="contact__actions" data-reveal>
+            <a class="btn btn--primary btn--lg magnetic" href="#work"><span>Explore my work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo-mark">AM</span>
+        <div>
+          <strong>Abdul Mateen</strong>
+          <span>Web Developer · 3D · AI</span>
+        </div>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> Abdul Mateen. Designed &amp; built by me with HTML, CSS, JavaScript &amp; Three.js.</p>
+      <a href="#top" class="footer__top">Back to top
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+    <div class="footer__big" aria-hidden="true">Abdul Mateen</div>
+  </footer>
+
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+  </script>
+  <script type="module" src="js/hero.js?v=3"></script>
+  <script src="js/main.js?v=3" defer></script>
+</body>
+</html>
